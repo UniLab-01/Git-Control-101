@@ -1,39 +1,30 @@
-Advanced Task – Well Done!
+# **Advanced Task – Well Done!**
 
-Congratulations! You have completed the basic task. It's time to move on to the advanced exercise!
+You have completed the basic task. It's time to move on to the **advanced exercise!**
 
-Your Instructions
+## **Your Instructions**
 
 Follow these steps to complete the advanced task:
 
-Switch branches: Switch to the advanced branch.
+- **Step 1 – Switch branches:** Switch to the `advanced` branch.
+- **Step 2 – Locate the files:** Find the XHTML (`.xhtml`) files in the repository.
+- **Step 3 – Edit the file:** Add your name and insert a picture.
+- **Step 4 – Rename the file:** Rename your edited file using the naming convention provided by your instructor.
+- **Step 5 – Stage your changes:** Use `git add` to stage your updated and renamed file.
+- **Step 6 – Commit your work:** Save your changes with a meaningful commit message.
+- **Step 7 – Push to GitHub:** Upload your completed work to the `advanced` branch.
 
-Locate the files: Find the XHTML (.xhtml) files in the repository.
-
-Edit the file: Add your name and insert a picture.
-
-Rename the file: Rename your edited file using the naming convention provided by your instructor.
-
-Stage your changes: Use git add to stage your updated and renamed file.
-
-Commit your work: Save your changes with a meaningful commit message.
-
-Push to GitHub: Upload your completed work to the advanced branch.
-
-Learning Objectives
+## **Learning Objectives**
 
 By completing this task, you will practise:
 
-Switching between Git branches.
+- **Branch management:** Switching between Git branches.
+- **XHTML editing:** Editing existing XHTML files.
+- **Image insertion:** Adding pictures to a webpage.
+- **File management:** Renaming files using Git.
+- **Version control:** Staging and committing changes.
+- **Collaboration:** Pushing your work to a shared GitHub branch.
 
-Editing XHTML files.
+---
 
-Adding images to a webpage.
-
-Renaming files using Git.
-
-Staging and committing changes.
-
-Pushing your work to a GitHub branch.
-
-Good luck, and enjoy the challenge!
+### **Good luck, and enjoy the challenge!**
